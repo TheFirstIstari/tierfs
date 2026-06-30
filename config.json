@@ -1,0 +1,22 @@
+{
+  "poll_interval": "10m",
+  "pool_mount": "/mnt/pool",
+  "mergerfs_bin": "mergerfs",
+  "tiers": [
+    {
+      "name": "hot",
+      "path": "/mnt/hot",
+      "threshold": "1h"
+    },
+    {
+      "name": "warm",
+      "path": "/mnt/warm",
+      "threshold": "168h"
+    },
+    {
+      "name": "cold",
+      "path": "/mnt/cold",
+      "threshold": "720h"
+    }
+  ]
+}
