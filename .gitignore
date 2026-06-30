@@ -1,0 +1,6 @@
+# Binaries
+tierfs
+tierfs-*
+
+# OS
+.DS_Store

@@ -1,0 +1,15 @@
+[Unit]
+Description=tierfs tiered storage daemon
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/tierfs /etc/tierfs/config.json
+Restart=on-failure
+RestartSec=5
+ProtectSystem=full
+ProtectHome=read-only
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

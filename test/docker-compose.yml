@@ -12,8 +12,6 @@ services:
       - warm_data:/mnt/warm
       - cold_data:/mnt/cold
     command: ["./tierfs", "/etc/tierfs/config.json"]
-    # ponytail: singe container test, no NFS between containers
-    # volumes are shared directly — sufficient for testing migration logic
 
 volumes:
   hot_data:

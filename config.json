@@ -2,6 +2,8 @@
   "poll_interval": "10m",
   "pool_mount": "/mnt/pool",
   "mergerfs_bin": "mergerfs",
+  "prefetch": 3,
+  "api_addr": ":8091",
   "tiers": [
     {
       "name": "hot",
